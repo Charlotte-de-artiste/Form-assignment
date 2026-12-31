@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+
+    <h1 align="left"> Register - Create Account </h1>
+<form>
+    <label>Your Name </label> &nbsp; <input type="text" name="Your Name" size="30px" required><br>
+    <br>
+
+    <label>E-Mail ID </label>&nbsp;<input type="text" name="email" size="60px" required><br> 
+    <br>
+
+    <label>Alternate<br> E-Mail ID</label>&nbsp; <input type="text" name="alternate E-mail" size="60px" required><br> 
+    <br>
+    <p align="left">                           Country Code&nbsp; -&nbsp; City Code&nbsp; -&nbsp; Phone Number&nbsp;</p><br>
+    <label>Your Phone</label>
+    <input type="number" name="country-code"> - <input type="number" name="city-code"> - <input type="number" name="phone-number">
+    <br><br>
+
+    <label>Mobile Phone</label>
+    <input type="number" name="mobile-phone"><br> 
+    <br>
+    <label>Your Postal Address</label>
+    <textarea rows="3" cols="30" required></textarea>
+    <br> 
+    <label>Country</label>&nbsp;<select required>
+        <option value="placeholder">---------Select one----------</option>
+        <option value="US">United States of America</option>
+        <option value="UK">United Kingdom</option>
+        <option value="MM">Myanmar</option>
+        <option value="THAI">Thailand</option>
+        <option value="Viet">Vietnam</option>
+    </select><br> 
+    <label>Password</label>
+    <input type="password" name="pwd" size="30px"><br>
+    <lable>Re-enter Password</lable>
+    <input type="password" name="pwd" size="30px"> <br>
+    <input type="checkbox" name="terms-and-conditions" value="I-accept-the-terms-of-use">&nbsp;<p>I accept the <a href=#>Terms of Use.</a></p>
+
+
+    <input type="submit" value="continue > >"> <input type="reset" value="reset">
+</form>
+</body>
+</html>
